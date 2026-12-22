@@ -40,7 +40,7 @@ def send_phone_alert(message):
     if NTFY_TOPIC:
         try:
             requests.post(
-                f"https://ntfy.sh{NTFY_TOPIC}",
+                f"https://ntfy.sh/{NTFY_TOPIC}",
                 data=message.replace("*", "").encode("utf-8"),
                 timeout=15
             )
